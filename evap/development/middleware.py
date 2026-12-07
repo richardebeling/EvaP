@@ -27,7 +27,6 @@ class NuValidatorMiddleware:
     IGNORED_ERROR_PATTERNS = (
         "autocomplete",
         # accessibility
-        "aria",
         'same "nearest ancestor autofocus scoping root element"',
         # custom attributes
         "custom-success",
